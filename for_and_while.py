@@ -8,9 +8,9 @@
    - for döngüsü, bir dizi veya koleksiyon üzerinde yinelemek (iterate) için kullanılır.
    - Belirli bir sayı kadar veya bir koleksiyon üzerinde belirli bir işlemi tekrarlamak için kullanılır.
 """   
-     fruits = ["apple", "banana", "cherry"]
-     for fruit in fruits:
-         print(fruit)
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(fruit)
 
 
 
@@ -19,13 +19,13 @@
 
 """
    - range() fonksiyonu, belirli bir aralıktaki sayıları üreten bir koleksiyon oluşturur.
-   
+
    - range(başlangıç, bitiş, adım) şeklinde kullanılır.
 """
 
-     for i in range(1, 6, 2):
-         print(i)  # Output: 1 3 5
-    
+for i in range(1, 6, 2):
+    print(i)  # Output: 1 3 5
+
 
 
 
@@ -49,22 +49,22 @@
 
 """
    - while döngüsü, belirli bir koşul doğru olduğu sürece tekrarlar.
-   
+
    - Koşul her seferinde kontrol edilir ve koşul yanlış olduğunda döngü sonlandırılır.
 """
-     count = 0
-     while count < 5:
-         print(count)
-         count += 1
+count = 0
+while count < 5:
+    print(count)
+    count += 1
+
      
-     
-     
+
 
 # 2- Sonsuz Döngüler
 
 """
    - Koşulu her zaman doğru olan while döngüleri, sonsuz döngülere neden olabilir.
-   
+
    - Bu durumu engellemek için koşul kontrolünün doğru yapılması önemlidir.
 """
 
@@ -75,7 +75,7 @@
 
 """
    - break: Döngüyü sonlandırır.
-   
+
    - continue: Mevcut yinelemeden çıkar ve döngünün bir sonraki yinelemesine geçer.
 """
 
@@ -100,7 +100,7 @@ for i in range(1, 6):
 name = "John"  
 for char in name:  
     print(char) 
-    
+
     
 
 # for Döngü Kontrolü
@@ -143,3 +143,4 @@ while number < 10:
 
 while True:  
     print("This is an infinite loop.")
+    break  # örneği çalıştırırken program takılı kalmasın diye döngüden çıkıyoruz
