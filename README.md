@@ -5,6 +5,7 @@ Python'u sıfırdan öğrenirken tuttuğum konu konu notlar ve örnek kodlar.
 *Python fundamentals from scratch — notes and example code, topic by topic.*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+[![syntax check](https://github.com/sumeyyenuresin/Python/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/Python/actions/workflows/syntax.yml)
 
 ## 📚 Konular
 
